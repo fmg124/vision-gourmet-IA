@@ -1,0 +1,8 @@
+
+{
+  "name": "Visión Gourmet IA",
+  "description": "Sube la foto de un plato de comida para obtener su receta, información nutricional y beneficios para la salud. Descubre restaurantes cercanos que sirven el plato y chatea con un asistente de IA para cualquier pregunta culinaria.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
